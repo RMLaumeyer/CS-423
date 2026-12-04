@@ -1,0 +1,7 @@
+Metric,Value
+Strict WER,0.25
+Strict CER,0.03669724770642202
+Normalized WER,0.03896103896103896
+Normalized CER,0.01694915254237288
+Average Time (seconds),12.047922140000082
+Total Time (seconds),120.47922140000082

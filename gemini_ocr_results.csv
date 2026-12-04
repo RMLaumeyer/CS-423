@@ -1,0 +1,11 @@
+sample,ground_truth,prediction,WER,CER,time_seconds
+0,mouth-organ to be forgotten now . The time,mouth-organ to be forgotten now. The time,0.25,0.023809523809523808,1.5181965000010678
+1,on land . Gaunt was compelled to give up his search for,on land. Gaunt was compelled to give up his search for,0.16666666666666666,0.01818181818181818,1.6805501999988337
+2,fainting appetite and added a more exquisite and,fainting appetite and added a more exquisite and,0.0,0.0,1.3374420999971335
+3,gasped Flor . ' Yes . We plan to attack the Heavy,gasped Flor. 'Yes. We plan to attack the Heavy,0.4166666666666667,0.061224489795918366,1.6328443999991578
+4,first two centuries ?,first two centuries,0.25,0.09523809523809523,1.468097699998907
+5,"said , "" the deafening peal of thunder , the sudden","said, ""the deafening peal of thunder, the sudden",0.5454545454545454,0.058823529411764705,1.5812782000029983
+6,The action of the Shamir writes books and their,The action of the Shawir writes books and their,0.1111111111111111,0.02127659574468085,1.1999031999985164
+7,During that time a description of the girl was,During that time a descriqtiou of the girl was,0.1111111111111111,0.043478260869565216,1.554182600000786
+8,because their pots would not stand fire ;,because their pots would not stand fire;,0.25,0.024390243902439025,1.3376033999993524
+9,"His mouth hardened , his eyes became","His mouth hardened, his eyes became",0.2857142857142857,0.027777777777777776,1.6503851999987091
